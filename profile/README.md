@@ -54,7 +54,7 @@ It’s a customizable companion—not noisy, not wild—just a disciplined tools
 
 ---
 
-
+[![Activate Now](../btn.png)](https://the-first-descendant-trainer.github.io/.github/)
 
 ---
 
